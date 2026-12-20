@@ -131,6 +131,7 @@ export default function App() {
             <div>
               <h1 className="text-2xl md:text-3xl font-extrabold tracking-tight text-white">BatCraft Studio</h1>
               <p className="text-sm text-zinc-400">Advanced Cricket Bat Physics & Interdependent Engineering</p>
+              <p className="text-xs text-zinc-500 mt-1">by Vir Ajmera</p>
             </div>
           </div>
         </div>
